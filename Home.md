@@ -1,3 +1,8 @@
+### 코쿼의 마지막 프로젝트! 모두 해피코딩하세요~~
+![기부니가좋아지는쿼카짤](https://user-images.githubusercontent.com/92678400/173391735-abcd4b78-3b8b-4c7a-9864-c040b177108e.gif)
+<br>(짤 ThanksTo @ku-kim)
+
+---
 ## 그라운드 룰 
 - 2주 프로젝트로 스크럼은 매일 오전 10시에 진행한다.
 - 줌에서 프로젝트 진행을 한다.
@@ -17,4 +22,6 @@
 |[BC](https://github.com/hwicode)|[Riako](https://github.com/devjun10)
 |:----:|:----:|  
 |<img src="https://avatars.githubusercontent.com/u/95541996?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/92818747?v=4" width="100">|
+
+
 
