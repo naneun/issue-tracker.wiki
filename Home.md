@@ -1,4 +1,5 @@
-### 코쿼의 마지막 프로젝트! 모두 해피코딩하세요~~
+  * 코쿼에서의 마지막 프로젝트! 모두 해피코딩하세요~~<br>
+
 ![기부니가좋아지는쿼카짤](https://user-images.githubusercontent.com/92678400/173391735-abcd4b78-3b8b-4c7a-9864-c040b177108e.gif)
 <br>(짤 ThanksTo @ku-kim)
 
