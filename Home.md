@@ -18,15 +18,3 @@
 |:----:|:----:|  
 |<img src="https://avatars.githubusercontent.com/u/95541996?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/92818747?v=4" width="100">|
 
-
-## 브랜치 전략
-team-03
- | 
- | - develop-Android (개발)
- |     |
- |     | - Android-#이슈번호
- |  
- | - deploy (배포)
- | - develop-BE (개발)
-       |
-       | - BE-#이슈번호
