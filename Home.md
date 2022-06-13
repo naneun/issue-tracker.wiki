@@ -9,7 +9,7 @@
 
 
 [Android]
-|정박](https://github.com/cherrylime69)|[강형민](https://github.com/HyungMinKang)
+|[정박](https://github.com/cherrylime69)|[강형민](https://github.com/HyungMinKang)
 |:----:|:----:|  
 |<img src="https://avatars.githubusercontent.com/u/95393311?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/58967292?v=4" width="100">|
 
@@ -17,3 +17,16 @@
 |[BC](https://github.com/hwicode)|[Riako](https://github.com/devjun10)
 |:----:|:----:|  
 |<img src="https://avatars.githubusercontent.com/u/95541996?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/92818747?v=4" width="100">|
+
+
+## 브랜치 전략
+team-03
+ | 
+ | - develop-Android (개발)
+ |     |
+ |     | - Android-#이슈번호
+ |  
+ | - deploy (배포)
+ | - develop-BE (개발)
+       |
+       | - BE-#이슈번호
