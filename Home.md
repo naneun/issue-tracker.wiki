@@ -20,9 +20,9 @@
 |<img src="https://avatars.githubusercontent.com/u/95393311?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/58967292?v=4" width="100">|
 
 [Backend]
-|[BC](https://github.com/hwicode)|[Riako](https://github.com/naneun)
+|[BC](https://github.com/honeySleepr)|[Riako](https://github.com/naneun)
 |:----:|:----:|  
-|<img src="https://avatars.githubusercontent.com/u/95541996?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/47964708?v=4" width="100">|
+|<img src="https://avatars.githubusercontent.com/u/92678400?v=4" width="100">|<img src="https://avatars.githubusercontent.com/u/47964708?v=4" width="100">|
 
 
 
